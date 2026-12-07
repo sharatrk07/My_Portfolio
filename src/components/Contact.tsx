@@ -3,7 +3,9 @@ import { profile } from "../data";
 import { GitHubIcon, LinkedInIcon, MailIcon } from "./Icons";
 import Section from "./Section";
 
-const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined;
+// Web3Forms public access key (safe to expose; it only allows sending messages to my inbox)
+const ACCESS_KEY =
+  (import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined) || "bfe77181-53a0-4013-856e-e662670dc27f";
 
 type Status = "idle" | "sending" | "sent" | "error";
 
